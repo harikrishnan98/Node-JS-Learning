@@ -1,0 +1,14 @@
+[
+  {
+    "name": "HK",
+    "age": 24,
+    "role": "Developer",
+    "id": 101
+  },
+  {
+    "name": "New User",
+    "age": 30,
+    "role": "Tester",
+    "id": 102
+  }
+]
